@@ -75,11 +75,6 @@ const images = [
     className: "w-[429px] h-[580px] top-[145px] left-[6340px]",
   },
   {
-    src: "/figmaAssets/sec04-ill10.svg",
-    alt: "S img",
-    className: "w-[706px] h-[580px] top-0 left-0",
-  },
-  {
     src: "/figmaAssets/polygon-1.svg",
     alt: "S vid",
     className: "w-[420px] h-[580px] top-0 left-[703px]",
