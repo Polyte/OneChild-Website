@@ -81,13 +81,13 @@ export const StoriesSection = (): JSX.Element => {
     <section className="w-full relative">
       <ScrollArea className="w-full">
         <div className="flex items-start gap-0">
-          <Card className="min-w-[893px] h-[870px] bg-off-white border border-solid border-[#000000] relative">
+          <Card className="min-w-[893px] h-[870px] bg-off-white relative">
             <CardContent className="p-0 h-full relative">
               {storyPanels[0].content}
             </CardContent>
           </Card>
 
-          <Card className="min-w-[1991px] h-[870px] bg-off-white border border-solid border-[#000000] relative">
+          <Card className="min-w-[1991px] h-[870px] bg-off-white relative">
             <CardContent className="p-0 h-full relative">
               <div className="absolute w-[1991px] h-[726px] top-0 left-0">
                 {storyPanels[1].content}
@@ -95,7 +95,7 @@ export const StoriesSection = (): JSX.Element => {
             </CardContent>
           </Card>
 
-          <Card className="min-w-[1930px] h-[870px] bg-off-white border border-solid border-[#000000] relative">
+          <Card className="min-w-[1930px] h-[870px] bg-off-white relative">
             <CardContent className="p-0 h-full relative">
               <img
                 className="absolute w-[974px] h-[726px] top-0 left-[956px]"
@@ -107,7 +107,7 @@ export const StoriesSection = (): JSX.Element => {
             </CardContent>
           </Card>
 
-          <Card className="min-w-[1399px] h-[870px] bg-off-white border border-solid border-[#000000] relative">
+          <Card className="min-w-[1399px] h-[870px] bg-off-white relative">
             <CardContent className="p-0 h-full relative">
               <img
                 className="absolute w-[1399px] h-[766px] top-0 left-0"
@@ -116,7 +116,7 @@ export const StoriesSection = (): JSX.Element => {
             </CardContent>
           </Card>
 
-          <Card className="min-w-[1428px] h-[870px] bg-off-white border border-solid border-[#000000] relative">
+          <Card className="min-w-[1428px] h-[870px] bg-off-white relative">
             <CardContent className="p-0 h-full relative">
               {storyPanels[4].content}
             </CardContent>
