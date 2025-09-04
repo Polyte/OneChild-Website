@@ -24,7 +24,7 @@ export const Home = (): JSX.Element => {
           <div className="flex-1 relative">
             {/* Logo */}
             <div className="absolute top-5 left-[34px] z-10">
-              <img className="w-40 h-[30px]" alt="One child logo" src="/figmaAssets/onechild-logo.svg" />
+              <img className="w-32 h-16" alt="One child logo" src="/figmaAssets/onechild-logo.svg" />
             </div>
 
             {/* Sections in order from image */}
@@ -55,8 +55,22 @@ export const Home = (): JSX.Element => {
         </div>
 
         {/* Footer */}
-        <footer className="w-full">
-          <img className="w-full h-[870px] object-cover" alt="Footer" />
+        <footer className="w-full bg-gray-900 text-white p-8">
+          <div className="max-w-6xl mx-auto">
+            <div className="flex flex-col md:flex-row justify-between items-center">
+              <div className="mb-4 md:mb-0">
+                <img className="w-24 h-12" alt="One child logo" src="/figmaAssets/onechild-logo.svg" />
+              </div>
+              <div className="text-center md:text-right">
+                <p className="text-sm text-gray-300">
+                  OneChild Campaign - Supporting children worldwide
+                </p>
+                <p className="text-xs text-gray-400 mt-2">
+                  © 2024 OneChild. All rights reserved.
+                </p>
+              </div>
+            </div>
+          </div>
         </footer>
       </div>
     </main>
