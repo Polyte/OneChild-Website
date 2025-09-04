@@ -24,7 +24,7 @@ export const Home = (): JSX.Element => {
           <div className="flex-1 relative">
             {/* Logo */}
             <div className="absolute top-5 left-[34px] z-10">
-              <img className="w-40 h-[30px]" alt="One child logo" />
+              <img className="w-40 h-[30px]" alt="One child logo" src="/figmaAssets/onechild-logo.svg" />
             </div>
 
             {/* Sections in order from image */}

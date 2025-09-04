@@ -57,25 +57,25 @@ export const VideoSection = (): JSX.Element => {
   const nutritionCards = [
     {
       title: "Healthy Moms. Thriving Babies.",
-      image: "/figmaAssets/healthy.svg",
+      image: "/figmaAssets/sec04-ill01.svg",
       top: "top-0",
       left: "left-[8064px]",
     },
     {
       title: "Early Nutrition = Higher IQ",
-      image: "/figmaAssets/group.svg",
+      image: "/figmaAssets/sec04-ill11.svg",
       top: "top-0",
       left: "left-[8494px]",
     },
     {
       title: "Thriving Starts With Food",
-      image: "/figmaAssets/group.svg",
+      image: "/figmaAssets/sec04-ill11.svg",
       top: "top-0",
       left: "left-[8924px]",
     },
     {
       title: "A Stronger Workforce",
-      image: "/figmaAssets/group.svg",
+      image: "/figmaAssets/sec04-ill11.svg",
       top: "top-[389px]",
       left: "left-[8064px]",
     },
@@ -87,7 +87,7 @@ export const VideoSection = (): JSX.Element => {
     },
     {
       title: "Fuel the Mind Shape the Future",
-      image: "/figmaAssets/group.svg",
+      image: "/figmaAssets/sec04-ill11.svg",
       top: "top-[389px]",
       left: "left-[8924px]",
     },

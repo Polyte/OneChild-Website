@@ -44,48 +44,48 @@ const contentBlocks = [
 
 const images = [
   {
-    src: "",
+    src: "/figmaAssets/hero-video.svg",
     alt: "S vid",
     className: "w-[1150px] h-[580px] top-[145px] left-[1579px]",
     hasPlayButton: true,
   },
   {
-    src: "",
+    src: "/figmaAssets/holanathi-01.svg",
     alt: "S img",
     className: "w-[576px] h-[290px] top-36 left-[3744px]",
   },
   {
-    src: "",
+    src: "/figmaAssets/holanathi-02.svg",
     alt: "S img",
     className: "w-[576px] h-[290px] top-[434px] left-[3168px]",
   },
   {
-    src: "",
+    src: "/figmaAssets/sec04-ill07.svg",
     alt: "S img",
     className: "w-[429px] h-[580px] top-[145px] left-[5180px]",
   },
   {
-    src: "",
+    src: "/figmaAssets/sec04-ill08.svg",
     alt: "S img",
     className: "w-[429px] h-[580px] top-[145px] left-[5760px]",
   },
   {
-    src: "",
+    src: "/figmaAssets/sec04-ill09.svg",
     alt: "S img",
     className: "w-[429px] h-[580px] top-[145px] left-[6340px]",
   },
   {
-    src: "",
+    src: "/figmaAssets/sec04-ill10.svg",
     alt: "S img",
     className: "w-[706px] h-[580px] top-0 left-0",
   },
   {
-    src: "",
+    src: "/figmaAssets/polygon-1.svg",
     alt: "S vid",
     className: "w-[420px] h-[580px] top-0 left-[703px]",
   },
   {
-    src: "",
+    src: "/figmaAssets/vector-4.svg",
     alt: "S img",
     className: "w-[1440px] h-[507px] top-0 left-[8640px]",
   },
