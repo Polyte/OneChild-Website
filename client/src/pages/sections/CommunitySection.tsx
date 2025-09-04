@@ -11,7 +11,7 @@ const contentBlocks = [
     description:
       "A child who makes you smile without even trying. He loves running around barefoot, drawing with broken crayons, and asking many many questions.",
     videoSrc: "",
-    position: "left-[50px] top-[145px]",
+    position: "left-[145px] top-[145px]",
     width: "w-[517px]",
   },
   {
